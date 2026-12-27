@@ -33,6 +33,26 @@ jobs:
           github_user_name: mehmetefeaytas
           games: "pacman,breakout"
 
+      - name: recolor pacman & breakout SVGs to dark blue
+        run: |
+          set -euo pipefail
+          # The action has no color inputs, so remap the GitHub green/teal
+          # contribution palettes to the same dark-blue scale used by snake.
+          map='s/#ebedf0/#0a3069/gI;s/#9be9a8/#1f6feb/gI;s/#40c463/#0550ae/gI;s/#30a14e/#0d419d/gI;s/#216e39/#58a6ff/gI;s/#0e4429/#0a3069/gI;s/#006d32/#0d419d/gI;s/#26a641/#1f6feb/gI;s/#39d353/#58a6ff/gI'
+          shopt -s nullglob
+          files=(dist/pacman-contribution-graph*.svg dist/breakout-contribution-graph*.svg)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "no pacman/breakout SVGs found in dist" >&2
+            exit 1
+          fi
+          for f in "${files[@]}"; do
+            sed -i -E "$map" "$f"
+          done
+          if grep -Eiq "#(26a641|39d353|9be9a8|40c463|30a14e|216e39|0e4429|006d32|39c5cf)" "${files[@]}"; then
+            echo "legacy green/teal colors remain in pacman/breakout SVGs" >&2
+            exit 1
+          fi
+
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
