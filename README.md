@@ -4,21 +4,28 @@
 
 *Code, coffee, repeat.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mehmetefeaytas)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@mehmetefeaytas)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mehmetefeaytas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/mehmetefeaytas)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@mehmetefeaytas)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mehmetefeaytas)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/mehmetefeaytas)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/mehmetefeayta)
 
 <br />
 
-![Focus: AI, Security, Native Apps](https://rozet.dev/api/badges/generate?panels=3&primaryLabel=AI&secondaryLabel=Security&tertiaryLabel=Native%20Apps&lang=en&primaryBGColor=%236D28D9&secondaryBGColor=%230F766E&tertiaryBGColor=%23B45309)
-
-![Powered by Coffee](https://rozet.dev/badges/powered-by-coffee.svg) ![Open Source](https://rozet.dev/badges/open-source.svg) ![Built with Science](https://rozet.dev/badges/built-with-science.svg) ![Powered by Pull Requests](https://rozet.dev/badges/powered-by-pull-requests.svg)
+![AI](https://img.shields.io/badge/AI-6D28D9?style=flat-square)
+![Security](https://img.shields.io/badge/Security-0F766E?style=flat-square)
+![Native Apps](https://img.shields.io/badge/Native%20Apps-B45309?style=flat-square&logo=swift&logoColor=white)
+![Powered by Coffee](https://img.shields.io/badge/Powered%20by%20Coffee-6F4E37?style=flat-square&logo=buymeacoffee&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open%20Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white)
+![Built with Science](https://img.shields.io/badge/Built%20with%20Science-7C3AED?style=flat-square&logo=flask&logoColor=white)
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated section divider" />
 
 ## About
+
+<img align="right" width="100" src="https://media.giphy.com/media/2kTO2z0emYWekZ3MHf/200.gif" alt="Animated steaming coffee cup" />
 
 - 🎓 **Computer Engineering student** building across **AI, security, and native apps**.
 - 🧠 I build research-grade AI systems and small local-first products — often with an explicit honesty contract about what a system can and cannot prove.
@@ -26,10 +33,12 @@
 - ✍️ I occasionally write on [Medium](https://medium.com/@mehmetefeaytas).
 - ☕ Fueled by coffee — non-negotiable.
 
+<br clear="right" />
+
 **Focus areas**
 
-![AI / ML — Research and Agents](https://rozet.dev/api/badges/generate?primaryLabel=AI%20%2F%20ML&secondaryLabel=Research%20%26%20Agents&lang=en&primaryBGColor=%236D28D9&secondaryBGColor=%234C1D95)
-![Security — Disinformation and Verification](https://rozet.dev/api/badges/generate?primaryLabel=Security&secondaryLabel=Disinformation%20%26%20Verification&lang=en&primaryBGColor=%230F766E&secondaryBGColor=%23115E59)
+![AI / ML — Research & Agents](https://img.shields.io/badge/AI%20%2F%20ML-Research%20%26%20Agents-6D28D9?style=flat-square)
+![Security — Disinformation & Verification](https://img.shields.io/badge/Security-Disinformation%20%26%20Verification-0F766E?style=flat-square)
 
 ---
 
@@ -37,35 +46,37 @@
 
 **Languages**
 
-![Made with Python](https://rozet.dev/badges/made-with-python.svg)
-![Made with Swift](https://rozet.dev/badges/made-with-swift.svg)
-![Made with TypeScript](https://rozet.dev/badges/made-with-typescript.svg)
-![Made with JavaScript](https://rozet.dev/badges/made-with-javascript.svg)
-![Made with Dart](https://rozet.dev/badges/made-with-dart.svg)
-![Made with C](https://rozet.dev/badges/made-with-c.svg)
-![Made with C++](https://rozet.dev/badges/made-with-c-plus-plus.svg)
-![Made with C#](https://rozet.dev/badges/made-with-c-sharp.svg)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 **Frameworks & Platforms**
 
-![Made with Next.js](https://rozet.dev/badges/made-with-nextjs.svg)
-![Made with React](https://rozet.dev/badges/made-with-react.svg)
-![Made with FastAPI](https://rozet.dev/badges/made-with-fastapi.svg)
-![Made with Node.js](https://rozet.dev/badges/made-with-nodejs.svg)
-![Made with Flutter](https://rozet.dev/badges/made-with-flutter.svg)
-![Made with Tailwind CSS](https://rozet.dev/badges/made-with-tailwind-css.svg)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Infrastructure & Data**
 
-![Made with Docker](https://rozet.dev/badges/made-with-docker.svg)
-![Made with PostgreSQL](https://rozet.dev/badges/made-with-postgresql.svg)
-![Made with MySQL](https://rozet.dev/badges/made-with-mysql.svg)
-![Made with Git](https://rozet.dev/badges/made-with-git.svg)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **AI & Tooling**
 
-![AI Coding — Claude Code](https://rozet.dev/api/badges/generate?primaryLabel=AI%20Coding&secondaryLabel=Claude%20Code&lang=en&primaryBGColor=%23C15F3C&secondaryBGColor=%233F3A36&secondaryIcon=claude)
-![LLM APIs — OpenAI](https://rozet.dev/api/badges/generate?primaryLabel=LLM%20APIs&secondaryLabel=OpenAI&lang=en&primaryBGColor=%2310A37F&secondaryBGColor=%230B7A5F)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-111827?style=flat-square&logo=opencode&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 ---
 
@@ -166,11 +177,15 @@ My contribution graph, but playable — the grid gets eaten daily:
 
 ---
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated section divider" />
+
 ## Let's Connect
 
 - 💼 [LinkedIn](https://linkedin.com/in/mehmetefeaytas)
 - ✍️ [Medium](https://medium.com/@mehmetefeaytas)
 - 📸 [Instagram](https://instagram.com/mehmetefeaytas)
+- 🤗 [Hugging Face](https://huggingface.co/mehmetefeaytas)
+- 📊 [Kaggle](https://www.kaggle.com/mehmetefeayta)
 - 💻 [GitHub](https://github.com/mehmetefeaytas?tab=repositories)
 
 <p align="center"><sub>Code, coffee, repeat. ☕</sub></p>
