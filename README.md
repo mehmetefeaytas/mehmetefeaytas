@@ -25,15 +25,11 @@
 
 ## About
 
-<img align="right" width="100" src="https://media.giphy.com/media/2kTO2z0emYWekZ3MHf/200.gif" alt="Animated steaming coffee cup" />
-
 - 🎓 **Computer Engineering student** building across **AI, security, and native apps**.
 - 🧠 I build research-grade AI systems and small local-first products — often with an explicit honesty contract about what a system can and cannot prove.
 - 🔬 Recurring themes: explainable credit and risk models, Turkish legal NLP and benchmarks, disinformation triage, and privacy-first macOS and iOS software.
 - ✍️ I occasionally write on [Medium](https://medium.com/@mehmetefeaytas).
 - ☕ Fueled by coffee — non-negotiable.
-
-<br clear="right" />
 
 **Focus areas**
 
